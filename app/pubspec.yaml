@@ -47,7 +47,7 @@ dependencies:
   slider_button: ^2.0.0
   location: ^5.0.3
   local_auth: ^2.1.7
-  data_table_2: ^2.5.8
+  data_table_2: ^3.0.0
   scrollable_table_view: ^2.0.2
   editable: ^2.0.0
   http: ^1.1.0
